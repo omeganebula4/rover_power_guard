@@ -16,7 +16,7 @@ why, and to make it behave as specified.
 ```bash
 # 1. Put the package in your workspace
 cd src/
-git clone ...
+git clone https://github.com/omeganebula4/rover_power_guard.git
 cd ..
 
 # 2. Build (in workspace directory)
